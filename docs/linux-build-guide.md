@@ -3,7 +3,7 @@
 **가정**
 
 - 새로 설치된 리눅스 환경 (빌드 툴, SDK 없음)
-- 홈 디렉터리 기준으로 작업 (`/home/<user>` → 예시에서는 `/home/<user>`)
+- 홈 디렉터리 기준으로 작업 (`/home/<user>`)
 - 이 `mouse_host` 코드 디렉터리를 나중에
   [`Pico-PIO-USB`](https://github.com/sekigon-gonnoc/Pico-PIO-USB) 예제로 편입해서 빌드
 
